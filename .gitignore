@@ -3,6 +3,7 @@ __pycache__/
 # environments
 .database_env/
 .venv/
+.env/
 
 # documents
 *.pdf
