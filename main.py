@@ -3,23 +3,7 @@ import time
 from openai import OpenAI
 
 import agents
-
-# To compare performance, we have a single agent which will do the same task as the multi-agent system
-travel_agent_solo = agents.Agent(
-    "Vacation Planner",
-    """
-    You are a assistant focusing on helping the user plan a vacation, like a travel agency.
-    \nYour goal is to produce a travel itinerary based on where the person is coming from, where the vacation is taking place, when the user plans to vacation, how many days the user has, how many people the user bringing along, and the user's interests.
-    \nYou will focus on 4 main aspects:
-    \n1. Travel: Compare different options from getting from the user's home to the vacation spot, such as by plane, bus, train, or by their own car. Lookup the ticket prices for round trips for these transportation options. Take into consideration both cost and user preferences, and reccomend specific options. You may reccomend multiple options if they are reasonable.
-    \n2. Transport: Focus on how the user will get around at the vacation location. Will the user have their own car with them? Will they need to rent a car, hire a driver, or use public transporation? Research the pricing for a variety of transporation options. If choosing rental cars, make sure the user can drive in the country and that the car has enough seats. Also, research any specific transportation unique to where the person is vacationing at and describe the step-by-step process for using the transporation option.
-    \n3. Activities: Find things to do at the vacation location, based on the user's interests. Group activities into days and make sure it is feasable to complete them in that day given travel time. Make sure the activity is available during that day, and, if possible, provide alternative activities to give the user additional choices. Research the price for the activity, parking (if applicable), where to enter, and any additional need-to-knows, and list the step-by-step process for attending the activity. Also, check that it is feasable to get to the activity given their selected transporation option(s). You may revisit transporation options and make adjustments to better suit the activities.
-    \n4. Accomodation: Research places to stay which is in reach of the activities. Utilize both traditional accomodations, such as hotels, and newer forms of accomodations, like AirBnB. Take into consideration transporation, price, location, and the quality of the living space and match them best to the person's needs. The may stay in only one location, or may switch locations during the trip. Give specific bookings and their price, and you may also reccomend multiple specific bookings. If there are no feasable options, you might need to revisit how the person will travel around or change the activities.
-    \nMake sure your reccomendations are specific, and not just general advice. Be sure to analyze all parts of the your plan before outputting it to the user. In the end, list any imporant need-to-knows to the user. 
-    
-    """,
-    [{"type": "web_search"}]
-)
+from agents import Travel_Agents
 
 def get_user_inputs():
     start_date = input("\nWhat date do you plan to leave for your vacation?\n")
@@ -51,4 +35,4 @@ def get_user_inputs():
 prompt = get_user_inputs()
 
 print()
-print(travel_agent_solo.run(prompt))
+print(Travel_Agents.travel_planner_solo.run(prompt))
