@@ -1,0 +1,309 @@
+========================================================================
+VACATION ITINERARY
+========================================================================
+Dates: 2027-01-20 to 2027-01-27
+Origin: Pittsburgh, Pennsylvania
+Destination: Banff, Alberta, Canada
+Travelers: 2
+Budget: 9000
+
+------------------------------------------------------------------------
+DAY: 2027-01-20
+------------------------------------------------------------------------
+
+Travel from Pittsburgh to Calgary, then take a pre-booked shuttle to Banff. Keep the evening flexible for check-in and rest; if timing and daylight allow, take a short walk around central Banff. Sunrise is about 09:34 and sunset about 18:12 local time.
+
+TRAVEL: Recommended: connecting flight PIT–YYC plus Banff Airporter
+Cost per person: 644
+Booking URL: https://www.google.com/travel/flights?q=Flights%20from%20PIT%20to%20YYC%20Jan%2020%202027%20return%20Jan%2027%202027
+Reasoning: Planning estimate for round-trip flights and the round-trip airport shuttle combined—not a confirmed exact-date itinerary or fare. Nearby fare listings show PIT–YYC January one-way fares from USD 255, while the supplied research estimates round-trip flights plus shuttle at about USD 559–729 per person. There is no nonstop PIT–YYC service in the supplied research, so check connection times and match the shuttle to the booked flight. The Airporter is the simplest no-driving transfer because it runs directly between YYC and Banff. The operator lists winter service through May 31, 2027; fares are CAD 88.90 YYC-to-Banff and CAD 85.90 Banff-to-YYC one way, before GST and possible fuel surcharge. ([aircanada.com](https://www.aircanada.com/en-us/flights-from-pittsburgh-to-calgary?utm_source=openai))
+
+TRAVEL: Alternative: connecting flight PIT–YYC plus Brewster Express
+Cost per person: 603
+Booking URL: https://www.pursuit.com/experiences/brewster-express/
+Reasoning: A planning midpoint from the supplied research, not a confirmed fare for these dates. Brewster is another direct airport-to-Banff shuttle option; check its schedule against the actual flight and compare the final round-trip price and luggage terms before booking.
+
+TRAVEL: Lower-cost possibility: connecting flight PIT–YYC plus FlixBus from Calgary
+Cost per person: 550
+Booking URL: https://www.flixbus.ca/bus-routes/calgary-ab-banff-ab
+Reasoning: A rough planning estimate, not a confirmed date-specific fare. FlixBus leaves from Calgary rather than YYC, so this adds an airport-to-downtown transfer and more connection steps. It may be less convenient with winter luggage; verify the bus and airport-transfer schedules before relying on it.
+
+TRANSPORTATION: Banff Airporter from YYC to Banff
+Cost per person: 62
+Booking URL: https://banffairporter.com/schedule-rates/
+Reasoning: The approximate USD cost of the CAD 88.90 one-way adult fare before GST; this shuttle fare is already included in the USD 644 round-trip travel planning estimate above, so do not count it again in the trip budget. Winter departures from YYC run from morning into late evening, with a journey of about two hours. ([banffairporter.com](https://banffairporter.com/schedule-rates/?utm_source=openai))
+Steps:
+  0. Book the shuttle after selecting the actual flight; leave enough time after landing for baggage claim and any flight delay.
+  1. Check the operator's airport meeting-point instructions and luggage allowance before travel.
+  2. Ride to the Banff drop-off and continue to the hotel on foot, by local Roam bus, or by taxi if needed.
+
+ACTIVITIES: Optional short Banff townsite and Bow River orientation walk
+Cost per person: 0
+Booking URL: https://parks.canada.ca/pn-np/ab/banff/activ/marchehiver-winterwalking/banff
+Reasoning: A free, easy way to get oriented if the flight, shuttle, check-in, weather and daylight permit. Skip it if travel runs late or conditions are poor.
+Steps:
+  0. Check in and ask the hotel about current paths and nearby Roam stops.
+  1. Walk only a short, familiar route in central Banff and return before dark.
+  2. Use winter footwear with traction and avoid icy or closed paths.
+Availability:
+  Dates: 2027-01-20
+  Hours: Daylight only; arrival-dependent - 18:12
+Need to know: This is an optional town walk, not a fixed attraction appointment. Parks Canada admission applies when visiting the national park; see the pass note in additional_information.
+
+ACCOMMODATION: Red Carpet Inn — Standard King Room
+Cost per person: 49.27
+Booking URL: https://helloaxel.com/en/hotels/resume?city=banff-ca&place=Banff&in=2027-01-20&out=2027-01-27&party=2&hotel=1023422&name=Red+Carpet+Inn&via=%2Fen%2Fhotels%2Fbanff%2Fred-carpet-inn-1023422%2F2027-01-20%2F2027-01-27%2F2-adults&session=7a7fbbd4-65ee-4a7b-a683-d41e95e61852
+Address: 425 Banff Avenue, Banff, AB T1L 1H8, Canada
+Reasoning: The supplied live-search findings list a selectable Standard, King Bed room for the full seven-night stay at USD 689.79 total for two, including taxes and fees (about USD 49.27 per person per night). The listed rate was pay-later and refundable until January 16, 2027 at 8:59 p.m. hotel time. Confirm the named king room, total and cancellation terms in the final booking flow before paying; inventory and prices can change. The Banff Avenue location is convenient for town services and transit.
+
+------------------------------------------------------------------------
+DAY: 2027-01-21
+------------------------------------------------------------------------
+
+Take an easy winter walk on Fenland Trail, allowing time for the walk to and from the trailhead in daylight. Sunrise is about 09:33 and sunset about 18:13 local time.
+
+TRANSPORTATION: Walk from central Banff, or use Roam Route 7 to the Fenlands area
+Cost per person: 0
+Booking URL: https://roamtransit.com/schedules-routes/
+Reasoning: The Fenland trailhead is about a 1.5 km walk from downtown; Route 7 serves the Fenlands area in winter. Confirm the current stop and timetable if you prefer the bus. ([parks.canada.ca](https://parks.canada.ca/pn-np/ab/banff/activ/marchehiver-winterwalking/banff?utm_source=openai))
+Steps:
+  0. Check the morning trail conditions and Route 7 schedule, if using the bus.
+  1. Walk to the trailhead or board Route 7 at a signed stop.
+  2. Complete the marked loop and return to Banff before dark.
+
+ACTIVITIES: Fenland Trail winter walk
+Cost per person: 0
+Booking URL: https://parks.canada.ca/pn-np/ab/banff/activ/marchehiver-winterwalking/banff
+Reasoning: A short, easy, no-elevation-gain loop near town and a good first full-day outing. Parks Canada lists Fenland Trail as a 2.1 km loop and advises checking conditions because winter ice and weather can change difficulty. ([parks.canada.ca](https://parks.canada.ca/pn-np/ab/banff/activ/marchehiver-winterwalking/banff?utm_source=openai))
+Steps:
+  0. Check the Parks Canada trail report and weather before setting out.
+  1. Walk from downtown or take Route 7 if its current schedule and stop suit your hotel.
+  2. Follow the marked loop; wear warm layers and traction footwear if the trail is icy.
+  3. Return to town with daylight to spare.
+Availability:
+  Dates: 2027-01-21
+  Hours: Daylight; suggested start around 10:00 - 16:30 recommended return target
+Need to know: The trail has no separate activity admission charge, but a Parks Canada pass is required for park access. Trail conditions can change quickly.
+
+ACCOMMODATION: Red Carpet Inn — Standard King Room
+Cost per person: 49.27
+Booking URL: https://helloaxel.com/en/hotels/resume?city=banff-ca&place=Banff&in=2027-01-20&out=2027-01-27&party=2&hotel=1023422&name=Red+Carpet+Inn&via=%2Fen%2Fhotels%2Fbanff%2Fred-carpet-inn-1023422%2F2027-01-20%2F2027-01-27%2F2-adults&session=7a7fbbd4-65ee-4a7b-a683-d41e95e61852
+Address: 425 Banff Avenue, Banff, AB T1L 1H8, Canada
+Reasoning: One night's per-person share of the listed USD 689.79 total for two people and seven nights. Confirm the live Standard King Room selection, final price and cancellation conditions before booking.
+
+------------------------------------------------------------------------
+DAY: 2027-01-22
+------------------------------------------------------------------------
+
+Visit Sulphur Mountain by gondola, then go to Banff Upper Hot Springs using Roam Route 1. Sunrise is about 09:32 and sunset about 18:15 local time.
+
+TRANSPORTATION: Roam Route 1 to the Banff Gondola and Upper Hot Springs
+Cost per person: 2.77
+Booking URL: https://roamtransit.com/schedules-routes/
+Reasoning: Route 1 connects downtown Banff with both attractions. This is approximately CAD 2 each way converted to USD; check the current winter timetable and fare before travel. ([roamtransit.com](https://roamtransit.com/fares/?utm_source=openai))
+Steps:
+  0. Check Route 1's current winter timetable and choose a bus that works with the gondola ticket time.
+  1. Pay the exact fare or use an accepted mobile ticket.
+  2. Ride to the gondola, then continue by Route 1 to the hot springs.
+  3. Check the return bus schedule before entering the hot springs.
+
+ACTIVITIES: Banff Gondola and Upper Hot Springs
+Cost per person: 77.23
+Booking URL: https://book-canadianrockies.pursuit.com/activities/supplier/30032220/product/1663?adults=2&children=0&filters=supplierId%3D30032220&productCategoryId=1053&productSuperCategoryId=22
+Reasoning: The supplied date-specific research estimated gondola admission at about CAD 81.91 per adult and hot-springs admission at CAD 19.75 per adult; this activity estimate converts those admissions to USD and excludes the local bus fare listed separately. Book a timed gondola ticket and verify its final price. The gondola is scheduled to reopen January 16 after annual maintenance; January 22 falls within its published operating period. ([parks.canada.ca](https://parks.canada.ca/pn-np/ab/banff/visit/tarifs-fees?park=998&wbdisable=true&utm_source=openai))
+Steps:
+  0. Book a timed gondola admission for January 22 and confirm the price, operating hours and ticket terms.
+  1. Take Roam Route 1 to the gondola and arrive before the selected time.
+  2. Ride up, visit the summit areas if conditions allow, and ride back down.
+  3. Continue on Route 1 to Upper Hot Springs; bring a swimsuit or check the rental availability.
+  4. Return to Banff on Route 1, allowing time for the winter schedule.
+Availability:
+  Dates: 2027-01-22
+  Hours: 10:00 - 21:00
+Need to know: Gondola operations and summit access are weather-dependent. Hot Springs admission is separate from the gondola ticket. No car or parking is needed.
+
+ACCOMMODATION: Red Carpet Inn — Standard King Room
+Cost per person: 49.27
+Booking URL: https://helloaxel.com/en/hotels/resume?city=banff-ca&place=Banff&in=2027-01-20&out=2027-01-27&party=2&hotel=1023422&name=Red+Carpet+Inn&via=%2Fen%2Fhotels%2Fbanff%2Fred-carpet-inn-1023422%2F2027-01-20%2F2027-01-27%2F2-adults&session=7a7fbbd4-65ee-4a7b-a683-d41e95e61852
+Address: 425 Banff Avenue, Banff, AB T1L 1H8, Canada
+Reasoning: One night's per-person share of the listed USD 689.79 total for two people and seven nights. Confirm the live Standard King Room selection, final price and cancellation conditions before booking.
+
+------------------------------------------------------------------------
+DAY: 2027-01-23
+------------------------------------------------------------------------
+
+Plan for Johnston Canyon only if Parks Canada confirms the day-use area and trail are open. Route 9 has published Saturday service, but bus service alone does not confirm trail access. Sunrise is about 09:31 and sunset about 18:17 local time.
+
+TRANSPORTATION: Roam Route 9 to Johnston Canyon, conditional on trail reopening
+Cost per person: 6.93
+Booking URL: https://roamtransit.com/schedules-routes/johnston-canyon-regional-route-9/
+Reasoning: The CAD 10 adult day pass/return fare is about USD 6.93 per person. The January 23 timetable lists Banff departures at 09:15, 11:50, 13:55 and 15:30, and canyon returns at 11:00, 12:40, 14:45 and 16:20. Choose an early outbound and a return that leaves adequate hiking time; the 15:30 outbound and 16:20 return pairing is not practical for a hike. Route 9 is non-reservable. ([roamtransit.com](https://roamtransit.com/wp-content/uploads/2026/12/Route-9_Schedule_Winter.pdf?utm_source=openai#page=1))
+Steps:
+  0. Shortly before travel, check both Roam service alerts and the Parks Canada Johnston Canyon closure/trail status.
+  1. If the area is confirmed open, reach the Banff High School Transit Hub and board Route 9; arrive early because the route is non-reservable.
+  2. Pay the current fare or use an eligible pass.
+  3. Before hiking, note the return-bus time and be back at the stop well ahead of departure.
+
+ACTIVITIES: Johnston Canyon winter walk — only if Parks Canada confirms it is open
+Cost per person: 10.4
+Booking URL: https://parks.canada.ca/pn-np/ab/banff/activ/randonnee-hiking
+Reasoning: This is an estimated USD 15 CAD-equivalent allowance for traction-cleat rental; Route 9 fare is listed separately. Visit only if Parks Canada has lifted any closure and current conditions permit. A Parks Canada bulletin lists a Johnston Canyon area closure starting October 13, 2026 for construction, so verify the live status close to the visit rather than assuming the published bus schedule means the trail is accessible. ([parks.canada.ca](https://parks.canada.ca/pn-np/ab/banff/bulletins/06d4ef61-a3c9-4b65-8dfc-66d056252d6c?utm_source=openai))
+Steps:
+  0. Check the current Parks Canada closure bulletin and trail conditions the day before and the morning of the outing.
+  1. If open, take an early Route 9 bus and put on traction cleats before starting.
+  2. Walk only as far as conditions, fitness and your booked return bus allow.
+  3. If closed or unsafe, do not enter the closure area; use the nearby-town alternative instead.
+Availability:
+  Dates: 2027-01-23
+  Hours: Conditional; plan around an early Route 9 arrival - Return to the bus stop well before the selected bus
+Need to know: The trail is often icy in winter, and traction devices are strongly advisable. If the closure remains in force, replace this with a Banff townsite walk such as Fenland Trail, after checking its conditions.
+
+ACTIVITIES: Backup if Johnston Canyon remains closed: Banff townsite winter walk
+Cost per person: 0
+Booking URL: https://parks.canada.ca/pn-np/ab/banff/activ/marchehiver-winterwalking/banff
+Reasoning: A no-car, no-booking alternative that avoids the uncertain Johnston Canyon construction closure. Choose an open, nearby winter trail after checking Parks Canada conditions.
+Steps:
+  0. Check the Parks Canada trail report and weather in the morning.
+  1. Walk to Fenland Trail or another currently open route near Banff.
+  2. Keep the walk within daylight and turn back if conditions are poor.
+Availability:
+  Dates: 2027-01-23
+  Hours: Daylight; suggested start around 10:00 - 16:30 recommended return target
+Need to know: Use only routes Parks Canada lists as open; winter trail conditions can change quickly.
+
+ACCOMMODATION: Red Carpet Inn — Standard King Room
+Cost per person: 49.27
+Booking URL: https://helloaxel.com/en/hotels/resume?city=banff-ca&place=Banff&in=2027-01-20&out=2027-01-27&party=2&hotel=1023422&name=Red+Carpet+Inn&via=%2Fen%2Fhotels%2Fbanff%2Fred-carpet-inn-1023422%2F2027-01-20%2F2027-01-27%2F2-adults&session=7a7fbbd4-65ee-4a7b-a683-d41e95e61852
+Address: 425 Banff Avenue, Banff, AB T1L 1H8, Canada
+Reasoning: One night's per-person share of the listed USD 689.79 total for two people and seven nights. Confirm the live Standard King Room selection, final price and cancellation conditions before booking.
+
+------------------------------------------------------------------------
+DAY: 2027-01-24
+------------------------------------------------------------------------
+
+Take Roam Route 8X to Lake Louise Lakeshore for winter scenery and, if the rink is open and safe, skating. Sunrise is about 09:30 and sunset about 18:18 local time.
+
+TRANSPORTATION: Roam Route 8X Banff–Lake Louise reservable System Wide Day Pass
+Cost per person: 21.84
+Booking URL: https://roamtransit.com/fares/reservations/winter-reservations/
+Reasoning: The CAD 30 adult pass is about USD 20.80 per person; the CAD 3 booking transaction fee shared by two adds about USD 1.04 each. It includes a reserved same-day round trip between Banff and Lake Louise and unlimited eligible Roam service that day. Reserve both outbound and return seats. ([roamtransit.com](https://roamtransit.com/fares/reservations/winter-reservations/?utm_source=openai))
+Steps:
+  0. Reserve the January 24 System Wide Day Pass for each traveler and select outbound and return 8X departures.
+  1. Download the QR tickets and arrive at the Banff High School Transit Hub at least 20 minutes before departure.
+  2. At Lake Louise, use the Lakeshore stop; if using the Village–Lakeshore bus segment, carry exact cash and verify current service and fare.
+  3. Be at the return stop early for the reserved bus.
+
+ACTIVITIES: Lake Louise Lakeshore winter visit and optional skating
+Cost per person: 13.87
+Booking URL: https://www.banfflakelouise.com/experiences/ice-skating-lake-louise
+Reasoning: The activity allowance is an estimate of CAD 20 for skate rental, converted to USD; skating is free if you bring your own skates. The Route 8X pass is listed separately. The rink is weather- and ice-condition-dependent, so confirm its status on the day. ([roamtransit.com](https://roamtransit.com/fares/reservations/winter-reservations/?utm_source=openai))
+Steps:
+  0. Check the rink and lake conditions before leaving Banff.
+  1. Ride the reserved Route 8X to Lake Louise Lakeshore.
+  2. Skate only on the maintained rink if it is open; otherwise enjoy the lakeshore from designated safe areas.
+  3. Return to the reserved 8X stop early and board the booked bus.
+Availability:
+  Dates: 2027-01-24
+  Hours: Daylight visit; choose a morning 8X departure - Allow time to return before sunset at 18:18
+Need to know: Moraine Lake is closed to visitors in winter. Do not walk or skate on unmaintained ice. The Route 8X pass is not a Parks Canada pass.
+
+ACCOMMODATION: Red Carpet Inn — Standard King Room
+Cost per person: 49.27
+Booking URL: https://helloaxel.com/en/hotels/resume?city=banff-ca&place=Banff&in=2027-01-20&out=2027-01-27&party=2&hotel=1023422&name=Red+Carpet+Inn&via=%2Fen%2Fhotels%2Fbanff%2Fred-carpet-inn-1023422%2F2027-01-20%2F2027-01-27%2F2-adults&session=7a7fbbd4-65ee-4a7b-a683-d41e95e61852
+Address: 425 Banff Avenue, Banff, AB T1L 1H8, Canada
+Reasoning: One night's per-person share of the listed USD 689.79 total for two people and seven nights. Confirm the live Standard King Room selection, final price and cancellation conditions before booking.
+
+------------------------------------------------------------------------
+DAY: 2027-01-25
+------------------------------------------------------------------------
+
+Take an easy Banff townsite day with a walk toward Surprise Corner and Bow Falls if paths are open and conditions are safe. Sunrise is about 09:29 and sunset about 18:20 local time.
+
+TRANSPORTATION: Walk from central Banff
+Cost per person: 0
+Booking URL: https://parks.canada.ca/pn-np/ab/banff/activ/randonnee-hiking
+Reasoning: The suggested viewpoints are near town and do not require a car, paid transfer or parking.
+Steps:
+  0. Check trail conditions and weather before leaving.
+  1. Follow marked pedestrian routes from town to Surprise Corner and Bow Falls.
+  2. Turn back if ice, visibility or weather makes continuing unsafe.
+
+ACTIVITIES: Surprise Corner and Bow Falls winter walk
+Cost per person: 0
+Booking URL: https://parks.canada.ca/pn-np/ab/banff/activ/randonnee-hiking
+Reasoning: A flexible, no-booking outing close to Banff after the longer excursions. Parks Canada identifies accessible hiking routes and recommends checking current conditions. ([parks.canada.ca](https://parks.canada.ca/pn-np/ab/banff/activ/randonnee-hiking?utm_source=openai))
+Steps:
+  0. Review the Parks Canada trail report and weather.
+  1. Walk to Surprise Corner and continue toward Bow Falls only if the route is open and safe.
+  2. Return to town before dark and use traction footwear on icy paths.
+Availability:
+  Dates: 2027-01-25
+  Hours: Daylight; suggested start around 10:00 - 16:30 recommended return target
+Need to know: No attraction ticket or parking is needed. A Parks Canada pass is still required for park access.
+
+ACCOMMODATION: Red Carpet Inn — Standard King Room
+Cost per person: 49.27
+Booking URL: https://helloaxel.com/en/hotels/resume?city=banff-ca&place=Banff&in=2027-01-20&out=2027-01-27&party=2&hotel=1023422&name=Red+Carpet+Inn&via=%2Fen%2Fhotels%2Fbanff%2Fred-carpet-inn-1023422%2F2027-01-20%2F2027-01-27%2F2-adults&session=7a7fbbd4-65ee-4a7b-a683-d41e95e61852
+Address: 425 Banff Avenue, Banff, AB T1L 1H8, Canada
+Reasoning: One night's per-person share of the listed USD 689.79 total for two people and seven nights. Confirm the live Standard King Room selection, final price and cancellation conditions before booking.
+
+------------------------------------------------------------------------
+DAY: 2027-01-26
+------------------------------------------------------------------------
+
+Keep this as a flexible weather or rest day. Choose Fenland Trail again if its conditions are good, or check whether a Banff outdoor rink is open. Sunrise is about 09:27 and sunset about 18:22 local time.
+
+TRANSPORTATION: Walk or use Roam Route 7 to Fenlands
+Cost per person: 0
+Booking URL: https://roamtransit.com/schedules-routes/
+Reasoning: Walking is simplest from central Banff; Route 7 is a winter option for the Fenlands area. Check current schedules and fares if using it. ([roamtransit.com](https://roamtransit.com/wp-content/uploads/2026/10/2026-Roam-OverView-Map-Print-Out-1.pdf?utm_source=openai#page=1))
+Steps:
+  0. Check trail and rink status, weather, and the Route 7 timetable if needed.
+  1. Walk or take Route 7 to the selected activity.
+  2. Return before dark; use a taxi only if winter conditions make walking impractical.
+
+ACTIVITIES: Flexible choice: Fenland Trail or a currently open Banff outdoor rink
+Cost per person: 0
+Booking URL: https://banff.ca/OutdoorSkating
+Reasoning: An easy backup day near town. Outdoor rink operation depends on weather and ice conditions; skate rental, if needed, is extra and should be confirmed locally.
+Steps:
+  0. Check the Town of Banff rink status and Parks Canada trail report that morning.
+  1. Choose only an open rink or an open trail; ask about skate rental availability and price if needed.
+  2. Keep the outing short enough to return in daylight.
+Availability:
+  Dates: 2027-01-26
+  Hours: Daylight for trail; rink hours vary - Check the current rink status and hours
+Need to know: The listed activity cost excludes any rental charge. Do not skate on unmaintained ice.
+
+ACCOMMODATION: Red Carpet Inn — Standard King Room
+Cost per person: 49.27
+Booking URL: https://helloaxel.com/en/hotels/resume?city=banff-ca&place=Banff&in=2027-01-20&out=2027-01-27&party=2&hotel=1023422&name=Red+Carpet+Inn&via=%2Fen%2Fhotels%2Fbanff%2Fred-carpet-inn-1023422%2F2027-01-20%2F2027-01-27%2F2-adults&session=7a7fbbd4-65ee-4a7b-a683-d41e95e61852
+Address: 425 Banff Avenue, Banff, AB T1L 1H8, Canada
+Reasoning: One night's per-person share of the listed USD 689.79 total for two people and seven nights. Confirm the live Standard King Room selection, final price and cancellation conditions before booking.
+
+------------------------------------------------------------------------
+DAY: 2027-01-27
+------------------------------------------------------------------------
+
+Check out and travel from Banff to YYC for the return flight to Pittsburgh. Keep the morning free of fixed activities because the flight time is not yet confirmed.
+
+TRANSPORTATION: Banff Airporter from Banff to YYC
+Cost per person: 60
+Booking URL: https://banffairporter.com/schedule-rates/
+Reasoning: Approximate USD equivalent of the published CAD 85.90 adult one-way fare before GST; this transfer is already included in the USD 644 round-trip travel planning estimate and should not be counted again. The winter schedule lists Banff departures from 05:00 through 20:00, with an approximately two-hour ride. Select a departure with a comfortable airport check-in and winter-delay buffer after the flight is booked. ([banffairporter.com](https://banffairporter.com/schedule-rates/?utm_source=openai))
+Steps:
+  0. Book the Banff-to-YYC shuttle after confirming the return flight time.
+  1. Choose an appropriately early departure and verify the pickup location with the operator.
+  2. Check out, board at the confirmed pickup point and travel to YYC.
+  3. Allow for winter road conditions and the airline's check-in and baggage deadlines.
+
+ACCOMMODATION: Red Carpet Inn — Standard King Room
+Cost per person: 49.27
+Booking URL: https://helloaxel.com/en/hotels/resume?city=banff-ca&place=Banff&in=2027-01-20&out=2027-01-27&party=2&hotel=1023422&name=Red+Carpet+Inn&via=%2Fen%2Fhotels%2Fbanff%2Fred-carpet-inn-1023422%2F2027-01-20%2F2027-01-27%2F2-adults&session=7a7fbbd4-65ee-4a7b-a683-d41e95e61852
+Address: 425 Banff Avenue, Banff, AB T1L 1H8, Canada
+Reasoning: This is the final night's share of the seven-night stay, checking out on January 27. The per-person nightly estimate is USD 49.27, based on the listed USD 689.79 total for two people. Confirm the named king room, final total and cancellation terms in the booking flow.
+
+------------------------------------------------------------------------
+ADDITIONAL INFORMATION
+------------------------------------------------------------------------
+Budget planning: the recommended USD 644 per person travel estimate includes round-trip airfare plus airport shuttle; for two, that is about USD 1,288. The listed hotel candidate is USD 689.79 total for seven nights for two, including taxes and fees according to the supplied live-search findings. These figures leave substantial room within the USD 9,000 total budget for park passes, activities, meals, baggage and other expenses, but flights and a king room are not booked until confirmed at checkout. Buy or otherwise arrange Parks Canada admission: the published adult Discovery Pass is CAD 83.50 each (about USD 58 at the research conversion rate), versus CAD 12.25 per adult per day; confirm current validity and pricing before buying. The Family/Group Discovery Pass is defined for people arriving in one vehicle, so do not assume it applies to travelers using transit. ([parks.canada.ca](https://parks.canada.ca/pn-np/ab/banff/visit/tarifs-fees?park=998&wbdisable=true&utm_source=openai)) All daylight times are Banff local time (MST); around these dates sunrise is about 09:27–09:34 and sunset about 18:12–18:22, so plan outdoor outings for roughly 10:00–16:30 and allow extra time to return. The Johnston Canyon outing is conditional: check Parks Canada’s live closure bulletin and trail status shortly before January 23. Moraine Lake is closed in winter; Banff Routes 4 and 6 do not operate in winter. Recheck future transit schedules, trail conditions, attraction hours, baggage rules, exchange rates and all live prices before departure.

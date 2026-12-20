@@ -1,0 +1,409 @@
+{
+    "start_date": "2027-10-12",
+    "end_date": "2027-10-19",
+    "traveler_count": 2,
+    "origin": "Pittsburgh",
+    "destination": "Miami",
+    "budget": 9000,
+    "itinerary": [
+      {
+        "date": "2027-10-12",
+        "description": "Travel to Miami, check in, and keep the evening flexible. If arrival time and energy allow, take a short walk to a nearby beach access point.",
+        "travel_options": [
+          {
+            "name": "Recommended: round-trip flight from Pittsburgh (PIT) to Miami (MIA)",
+            "cost_per_person": 520,
+            "reasoning": "Planning estimate for round-trip economy airfare plus one checked bag per traveler each way; estimated $1,040 total for two. Current route information lists nonstop service, but the exact October 12–19, 2027 flight times and fare are not guaranteed. Compare and confirm the selected itinerary and baggage rules before purchase. Current airline route pages show PIT–MIA service. ([southwest.com](https://www.southwest.com/en/flights/flights-from-pittsburgh-to-miami?utm_source=openai))",
+            "booking_url": "https://www.aa.com/en-us/flights-from-pittsburgh-to-miami"
+          },
+          {
+            "name": "Alternative: drive your own car",
+            "cost_per_person": 460,
+            "reasoning": "Planning estimate of about $920 total for two, including fuel, toll allowance, seven days of Miami parking, and one overnight stop in each direction; vehicle wear is excluded. The drive is about 1,170 miles and 19.5 hours of wheel time each way before breaks, traffic, and overnight stops. This is feasible but substantially less convenient than flying for this weeklong trip.",
+            "booking_url": "https://www.google.com/maps/dir/Pittsburgh,+PA/Miami,+FL"
+          },
+          {
+            "name": "Alternative: Greyhound/FlixBus",
+            "cost_per_person": 450,
+            "reasoning": "Planning estimate of about $900 total for two round-trip tickets. Allow at least about 57 hours of travel round trip, before connection and delay time; this is possible but consumes much of the vacation. October 2027 schedules and fares should be checked when booking.",
+            "booking_url": "https://www.greyhound.com/bus-routes/pittsburgh-pa-miami-fl"
+          },
+          {
+            "name": "Alternative: Amtrak Floridian",
+            "cost_per_person": 656,
+            "reasoning": "Planning estimate of about $1,312 total for two round-trip coach fares. Allow roughly 73–74 hours of train travel round trip, before delays. Exact October 2027 fares and schedules should be confirmed before choosing rail.",
+            "booking_url": "https://www.amtrak.com/routes/floridian-train.html"
+          }
+        ],
+        "transportation_options": [
+          {
+            "name": "MIA to South Beach by Route 150 Airport Express",
+            "cost_per_person": 2.75,
+            "reasoning": "Lowest-cost airport transfer if using the Moxy at 915 Washington Avenue: take the free MIA Mover to the airport transit station, then board Route 150 toward Miami Beach. The planning fare is $2.75 per person each way under the fare schedule currently set to take effect February 1, 2027; confirm fare, service, and stop locations closer to travel. Miami-Dade has published the planned fare change. ([miamidade.gov](https://www.miamidade.gov/global/transportation/fare-increase.page?utm_source=openai))",
+            "booking_url": "https://www.miamidade.gov/global/service.page?Mduid_service=ser1578323661475590",
+            "usage_steps": [
+              "At MIA, follow signs for the free MIA Mover to the airport transit station.",
+              "Check the GO Miami-Dade Transit app for the current Route 150 arrival and service alerts.",
+              "Pay using a contactless bank card, digital wallet, or eligible transit payment method.",
+              "For Moxy, get off near Washington Avenue and 9th Street, then walk to 915 Washington Avenue.",
+              "Allow approximately 45–70 minutes door to door, including the airport connection and bus wait; use rideshare if the bus schedule does not fit your arrival."
+            ]
+          },
+          {
+            "name": "Airport rideshare or official taxi",
+            "cost_per_person": 30,
+            "reasoning": "Convenient with luggage or a late arrival. Budget approximately $60–$120 per vehicle round trip for two as a planning estimate; app prices vary with traffic and demand. For the North Beach rental at 580 72nd Street, a direct rideshare avoids the extra transit connection. Check the live app fare before confirming.",
+            "booking_url": "https://www.miami-airport.com/public-transportation.asp",
+            "usage_steps": [
+              "After collecting luggage, compare the displayed Uber and Lyft fares and select the vehicle size that fits your bags.",
+              "Follow the app’s assigned arrivals-level pickup location and verify the car and license plate.",
+              "For a taxi, use the official taxi stand and ask for the meter; decline unsolicited curbside offers.",
+              "Allow extra time for traffic, especially on the return trip to the airport."
+            ]
+          }
+        ],
+        "activity_options": [
+          {
+            "name": "Optional arrival-day beach or Beachwalk stroll",
+            "cost_per_person": 0,
+            "reasoning": "A flexible, no-ticket way to get oriented after check-in. Keep it short and skip it if the flight arrives late or you are tired. The Beachwalk is currently listed as open 24 hours, but local access, weather, and advisories on the date may differ.",
+            "booking_url": "https://www.miamibeachfl.gov/city-hall/parks-and-recreation/parks-facilities-directory/beachwalk/",
+            "usage_steps": [
+              "Check in and ask the hotel or rental host for the nearest public beach access.",
+              "Check local weather and beach advisories before heading out.",
+              "Walk only as far as time and energy allow; no ticket or parking is needed."
+            ],
+            "availability": [
+              {
+                "dates": [
+                  "2027-10-12"
+                ],
+                "opening_time": "00:00",
+                "closing_time": "23:59"
+              }
+            ],
+            "need_to_know": "Arrival time is unknown, so this is optional. Keep valuables with you and do not leave belongings unattended on the beach."
+          }
+        ],
+        "accommodation_options": [
+          {
+            "name": "Moxy Miami South Beach",
+            "cost_per_person": 1150,
+            "address": "915 Washington Avenue, Miami Beach, FL 33139",
+            "booking_url": "https://www.marriott.com/en-us/hotels/miaox-moxy-miami-south-beach/overview/",
+            "reasoning": "Recommended for a walkable South Beach base. The planning estimate is about $2,300 total for two adults for seven nights, or $1,150 per person; it is not a confirmed October 2027 quote. The estimate includes approximate taxes and the reported destination fee. Near the beach, Ocean Drive, and other South Beach sights; avoid renting a car because reported hotel parking is costly. Verify the final rate, destination fee, deposit, cancellation terms, and any taxes before paying."
+          },
+          {
+            "name": "NEW Modern 1BR Condo in Prime Miami Beach Location (72 Park, Nomada Residences)",
+            "cost_per_person": 950,
+            "address": "580 72nd Street, Miami Beach, FL 33141",
+            "booking_url": "https://www.nomadaresidences.com/property/721130357054767116/new-modern-1br-condo-in-prime-miami-beach-location",
+            "reasoning": "Lower-cost North Beach alternative. Planning estimate is about $1,900 total for two for seven nights, or $950 per person; nightly calendar prices were displayed before taxes and fees, so this is not a confirmed checkout total. This location is farther from South Beach but has nearby bus and free trolley connections. Verify availability, full fees, and cancellation terms in the booking checkout."
+          },
+          {
+            "name": "NEW 2-Bed/1-Bath Condo Miami Beach (72 Park, Nomada Residences)",
+            "cost_per_person": 1325,
+            "address": "580 72nd Street, Miami Beach, FL 33141",
+            "booking_url": "https://www.nomadaresidences.com/property/721128183407051884/new-2-bed1-bath-condo-miami-beach",
+            "reasoning": "Roomier North Beach alternative, likely more space than two travelers need. Planning estimate is about $2,650 total for seven nights, or $1,325 per person; the listing calendar showed pre-tax nightly prices, not a confirmed all-in checkout price. Verify final fees, dates, and cancellation terms. Building parking is listed as paid and can be expensive, so a no-car stay is preferable."
+          }
+        ]
+      },
+      {
+        "date": "2027-10-13",
+        "description": "Spend the morning at South Beach, then visit the Miami Beach Botanical Garden and finish with a relaxed walk on Lincoln Road.",
+        "transportation_options": [
+          {
+            "name": "Walk and use the free Miami Beach Trolley",
+            "cost_per_person": 0,
+            "reasoning": "Convenient for South Beach, the Botanical Garden, and Lincoln Road without a car. From North Beach, allow roughly 30–45 minutes each way to South Beach depending on waits and route. The trolley is currently free and published as operating daily from 8 a.m. to 11 p.m., generally about every 20 minutes; recheck the live tracker and 2027 service. ([miamibeachfl.gov](https://www.miamibeachfl.gov/city-hall/transportation/trolley/?agency_id=2362&intent=info&utm_source=openai))",
+            "booking_url": "https://www.miamibeachfl.gov/city-hall/transportation/trolley/",
+            "usage_steps": [
+              "Use the Transit app or the city’s trolley page to identify the current route and nearest stop.",
+              "Board the trolley showing the correct route and direction; no ticket or payment is currently required.",
+              "Walk the remaining distance to each stop and check live arrivals before returning."
+            ]
+          }
+        ],
+        "activity_options": [
+          {
+            "name": "Lummus Park and South Beach",
+            "cost_per_person": 0,
+            "reasoning": "Free beach time and a classic Miami Beach waterfront walk. There is no planned parking cost because the itinerary assumes no rental car.",
+            "booking_url": "https://www.miamibeachfl.gov/city-hall/parks-and-recreation/parks-facilities-directory/lummus-park/",
+            "usage_steps": [
+              "Go to the public beach area along Ocean Drive between 5th Street and 14th Place.",
+              "Bring water, sun protection, and a towel; use public beach access.",
+              "Check local beach and swimming advisories before entering the water."
+            ],
+            "availability": [
+              {
+                "dates": [
+                  "2027-10-13"
+                ],
+                "opening_time": "Sunrise",
+                "closing_time": "23:59"
+              }
+            ],
+            "need_to_know": "Weather, surf, water quality, events, and access restrictions can affect the beach on the day."
+          },
+          {
+            "name": "Miami Beach Botanical Garden and Lincoln Road",
+            "cost_per_person": 0,
+            "reasoning": "The garden is currently free and listed as open Tuesday–Sunday, 9 a.m.–5 p.m.; Wednesday fits that schedule. Follow with a walk along Lincoln Road. October 2027 hours and any closures are not guaranteed.",
+            "booking_url": "https://www.mbgarden.org/visit/",
+            "usage_steps": [
+              "Travel to the garden at 2000 Convention Center Drive on foot or by trolley.",
+              "Enter at the main entrance; ordinary visits are currently listed as free.",
+              "Walk or ride the trolley to Lincoln Road and allow time for meals or shopping separately."
+            ],
+            "availability": [
+              {
+                "dates": [
+                  "2027-10-13"
+                ],
+                "opening_time": "09:00",
+                "closing_time": "17:00"
+              }
+            ],
+            "need_to_know": "Wear comfortable shoes and bring water. Confirm the garden’s hours before visiting."
+          }
+        ]
+      },
+      {
+        "date": "2027-10-14",
+        "description": "Explore Downtown Miami and the waterfront, with a visit to Pérez Art Museum Miami (PAMM). The free weekday water taxi is an optional scenic crossing, not essential transportation.",
+        "transportation_options": [
+          {
+            "name": "Miami Beach Water Taxi, if operating, with bus or rideshare fallback",
+            "cost_per_person": 0,
+            "reasoning": "The current water-taxi service connects Maurice Gibb Memorial Park with Venetian Marina & Yacht Club in about 20 minutes and is currently weekday-only. It is a scenic option for this Thursday, but the 2027 service and timetable are not guaranteed. The Miami-side dock is not at PAMM, so allow time for a further walk or ride. If unavailable, use a county bus or rideshare across the causeway. ([miamibeachfl.gov](https://www.miamibeachfl.gov/city-hall/transportation/water-taxi/%3Ftwclid%3D2-mi2j8k18glcqocv30okr9gp5?utm_source=openai))",
+            "booking_url": "https://www.miamibeachfl.gov/city-hall/transportation/water-taxi/",
+            "usage_steps": [
+              "Check the City of Miami Beach water-taxi page for operating status and departure times on the day.",
+              "Reach the Maurice Gibb Memorial Park dock at 1790 Purdy Avenue and arrive early because current departures are relatively infrequent.",
+              "Take the boat to Venetian Marina & Yacht Club, then continue to PAMM on foot or by local ride.",
+              "If service is unavailable, check the GO Miami-Dade Transit trip planner or use rideshare."
+            ]
+          },
+          {
+            "name": "Miami-Dade bus and mainland local transit",
+            "cost_per_person": 5.5,
+            "reasoning": "Budget about $5.50 per person for a round trip using two standard bus rides at the planned $2.75 fare each way. The County currently lists that fare as beginning February 1, 2027; confirm fares, routes, and transfer rules closer to the trip. ([miamidade.gov](https://www.miamidade.gov/global/transportation/fare-increase.page?utm_source=openai))",
+            "booking_url": "https://www.miamidade.gov/global/transportation/fare-increase.page",
+            "usage_steps": [
+              "Use the GO Miami-Dade Transit trip planner to select the current route from your lodging to Downtown.",
+              "Pay with the same eligible contactless card or device for any applicable transfer benefits.",
+              "Check the return route and last departure before staying late."
+            ]
+          }
+        ],
+        "activity_options": [
+          {
+            "name": "Pérez Art Museum Miami (PAMM) and nearby waterfront",
+            "cost_per_person": 18,
+            "reasoning": "Current adult admission is $18; Thursday hours are listed as 11 a.m.–9 p.m. and current admission is free on Thursdays after 5 p.m. For budgeting, this plan uses the standard daytime adult admission. Buy online if available because tickets can sell out. October 2027 hours, exhibitions, and prices may change. ([pamm.org](https://www.pamm.org/en/visit/?utm_source=openai))",
+            "booking_url": "https://www.pamm.org/en/visit/",
+            "usage_steps": [
+              "Check the museum’s official visit page and ticket availability before setting out.",
+              "Go to 1103 Biscayne Boulevard; use the water-taxi onward connection, bus, or rideshare.",
+              "Show or purchase tickets at the museum and allow time for the galleries and waterfront.",
+              "If visiting after 5 p.m. for the currently listed free admission, confirm the return transit plan in advance."
+            ],
+            "availability": [
+              {
+                "dates": [
+                  "2027-10-14"
+                ],
+                "opening_time": "11:00",
+                "closing_time": "21:00"
+              }
+            ],
+            "need_to_know": "The free-after-5 p.m. offer and current hours are not guaranteed for October 2027. A late visit may not align with the current water-taxi schedule."
+          }
+        ]
+      },
+      {
+        "date": "2027-10-15",
+        "description": "Take a guided Art Deco walking tour in the morning, then spend the afternoon at Ocean Drive, Lummus Park, or the beach.",
+        "transportation_options": [
+          {
+            "name": "Walk from South Beach lodging; trolley or rideshare from North Beach",
+            "cost_per_person": 0,
+            "reasoning": "The tour starts at 1001 Ocean Drive, walkable from Moxy. From the 72nd Street rental, use the free Miami Beach Trolley or a rideshare; allow extra time for the longer trip and traffic. Current trolley service is free and runs 8 a.m.–11 p.m. daily, but check the 2027 route and tracker. ([miamibeachfl.gov](https://www.miamibeachfl.gov/city-hall/transportation/trolley/?agency_id=2362&intent=info&utm_source=openai))",
+            "booking_url": "https://www.miamibeachfl.gov/city-hall/transportation/trolley/",
+            "usage_steps": [
+              "Check the trolley route and live arrival time, or request a rideshare if staying in North Beach.",
+              "Get off near Ocean Drive and walk to the Art Deco Welcome Center.",
+              "Allow a buffer before the tour start and confirm your return option afterward."
+            ]
+          }
+        ],
+        "activity_options": [
+          {
+            "name": "Miami Design Preservation League Official Art Deco Walking Tour",
+            "cost_per_person": 50,
+            "reasoning": "A guided architecture walk that suits the city-exploration interest. The supplied planning information lists a daily 10:30 a.m. tour, approximately two hours and 1.5 miles, with a current adult estimate of $50. The operator’s October 2027 calendar, availability, and price must be confirmed before booking.",
+            "booking_url": "https://mdpl.org/tours/art-deco-walking-tour/",
+            "usage_steps": [
+              "Check the operator’s calendar and book October 15 when the date is available.",
+              "Arrive at the Art Deco Welcome Center, 1001 Ocean Drive, about 15 minutes before the listed start.",
+              "Check in and follow the guide for the walking tour.",
+              "Afterward, continue to the beach or Ocean Drive on foot."
+            ],
+            "availability": [
+              {
+                "dates": [
+                  "2027-10-15"
+                ],
+                "opening_time": "10:30",
+                "closing_time": "12:30"
+              }
+            ],
+            "need_to_know": "Wear comfortable walking shoes and bring water, sunglasses, and a hat. If the tour is unavailable, enjoy a self-guided walk through the Art Deco district."
+          }
+        ]
+      },
+      {
+        "date": "2027-10-16",
+        "description": "Visit Wynwood Walls and explore the surrounding public murals, galleries, and neighborhood streets on foot.",
+        "transportation_options": [
+          {
+            "name": "Rideshare to Wynwood or Miami-Dade transit",
+            "cost_per_person": 12.5,
+            "reasoning": "Budget about $25 per vehicle round trip for two as a planning estimate; actual rideshare prices vary. Public transit can cost less but takes longer and may require a transfer from Miami Beach. Check the live transit planner and app fares before leaving.",
+            "booking_url": "https://www.miamidade.gov/global/service.page?Mduid_service=ser1578323661475590",
+            "usage_steps": [
+              "Enter 2516 NW 2nd Avenue in a rideshare app and check the fare before confirming, or plan a bus route in the transit app.",
+              "Verify the pickup point and vehicle if using rideshare.",
+              "Walk between Wynwood Walls and nearby public murals, then check traffic and transit for the return."
+            ]
+          }
+        ],
+        "activity_options": [
+          {
+            "name": "Wynwood Walls and neighborhood mural walk",
+            "cost_per_person": 12,
+            "reasoning": "Current adult admission is $12 for self-guided museum entry. Current listed hours are 10:30 a.m.–6:30 p.m. daily; doors close 30 minutes before closing. The October 2027 ticket calendar, hours, and price may change. ([thewynwoodwalls.com](https://thewynwoodwalls.com/admissions?utm_source=openai))",
+            "booking_url": "https://thewynwoodwalls.com/admissions",
+            "usage_steps": [
+              "Check the official ticket page for the date, ticket rules, and current price.",
+              "Travel to 2516 NW 2nd Avenue and show the ticket at the entrance.",
+              "Explore the venue, then walk the surrounding public mural area in daylight.",
+              "Use rideshare or the current transit route planner for the return to Miami Beach."
+            ],
+            "availability": [
+              {
+                "dates": [
+                  "2027-10-16"
+                ],
+                "opening_time": "10:30",
+                "closing_time": "18:30"
+              }
+            ],
+            "need_to_know": "No rental-car parking is planned. If driving instead, the venue lists nearby garage and metered street parking; rates can vary and are not included here."
+          }
+        ]
+      },
+      {
+        "date": "2027-10-17",
+        "description": "Enjoy a relaxed North Beach beach day and walk through North Beach Oceanside Park. This is especially convenient if staying at the 72nd Street rental.",
+        "transportation_options": [
+          {
+            "name": "Walk or use the free Miami Beach Trolley",
+            "cost_per_person": 0,
+            "reasoning": "From the North Beach rental, the park area is a short local trip. From Moxy, use the Collins Express or another current trolley route; the current Collins Express connects North, Middle, and South Beach and operates daily. Allow extra time for stops and waits. Recheck service nearer travel. ([miamibeachfl.gov](https://www.miamibeachfl.gov/city-hall/transportation/trolley/collins-express-2/?utm_source=openai))",
+            "booking_url": "https://www.miamibeachfl.gov/city-hall/transportation/trolley/",
+            "usage_steps": [
+              "Check the current trolley map and live tracker, particularly if traveling from South Beach.",
+              "Ride to the nearest practical stop around North Beach Oceanside Park.",
+              "Walk to the park and return before sunset if using the park grounds."
+            ]
+          }
+        ],
+        "activity_options": [
+          {
+            "name": "North Beach Oceanside Park and beach",
+            "cost_per_person": 0,
+            "reasoning": "A free outdoor day with beach access and a quieter change of scene from South Beach. The park is currently listed as open sunrise to sunset; October 2027 conditions, access, and hours are not guaranteed.",
+            "booking_url": "https://www.miamibeachfl.gov/city-hall/parks-and-recreation/parks-facilities-directory/north-beach-oceanside-park/",
+            "usage_steps": [
+              "Travel to the park area around 79th–86th Streets and Collins Avenue.",
+              "Use public beach access and park facilities, and bring your own towel, water, and sun protection.",
+              "Check beach advisories before swimming and leave park grounds by sunset."
+            ],
+            "availability": [
+              {
+                "dates": [
+                  "2027-10-17"
+                ],
+                "opening_time": "Sunrise",
+                "closing_time": "Sunset"
+              }
+            ],
+            "need_to_know": "Food and drinks are not included in the activity cost. Weather, swimming conditions, and temporary closures may affect the outing."
+          }
+        ]
+      },
+      {
+        "date": "2027-10-18",
+        "description": "Explore Little Havana and Calle Ocho at a relaxed pace. Plan a neighborhood walk and a meal or coffee stop, with purchases covered by the separate meal budget.",
+        "transportation_options": [
+          {
+            "name": "Rideshare to Little Havana, with public transit as a lower-cost alternative",
+            "cost_per_person": 15,
+            "reasoning": "Budget about $30 per vehicle round trip for two as a planning estimate; fares vary with traffic and demand. Public transit from Miami Beach is cheaper but may take longer and require a transfer. Confirm the live route and fare before departure.",
+            "booking_url": "https://www.miamidade.gov/global/service.page?Mduid_service=ser1578323661475590",
+            "usage_steps": [
+              "Use the transit app or enter Calle Ocho in a rideshare app and compare current travel time and fare.",
+              "Travel to the Calle Ocho area around SW 8th Street and SW 12th Avenue.",
+              "Confirm a return route or rideshare pickup point before the evening."
+            ]
+          }
+        ],
+        "activity_options": [
+          {
+            "name": "Calle Ocho neighborhood walk and Máximo Gómez Park (Domino Park)",
+            "cost_per_person": 0,
+            "reasoning": "Free neighborhood exploration around Calle Ocho, the Walk of Fame, and Máximo Gómez Park at 801 SW 15th Avenue. The supplied planning information lists Domino Park as open daily, commonly 9 a.m.–6 p.m.; verify locally, as 2027 hours and nearby business schedules may differ.",
+            "booking_url": "https://www.miamiandbeaches.com/things-to-do/attractions/explore-calle-ocho-in-little-havana",
+            "usage_steps": [
+              "Travel to Calle Ocho and begin around SW 8th Street and SW 12th Avenue.",
+              "Walk the neighborhood and continue to Máximo Gómez Park near SW 15th Avenue.",
+              "Observe domino games respectfully; games are generally for club members, not visitors.",
+              "Choose a café or restaurant that is open Monday, then make the return trip."
+            ],
+            "availability": [
+              {
+                "dates": [
+                  "2027-10-18"
+                ],
+                "opening_time": "09:00",
+                "closing_time": "18:00"
+              }
+            ],
+            "need_to_know": "Meals, coffee, and shopping are extra. If weather or transit is inconvenient, substitute a shorter Downtown waterfront walk."
+          }
+        ]
+      },
+      {
+        "date": "2027-10-19",
+        "description": "Check out and travel to MIA for the return flight to Pittsburgh. If the flight time allows, take only a short walk near the lodging before collecting luggage.",
+        "transportation_options": [
+          {
+            "name": "Return to MIA by Route 150 from South Beach or rideshare",
+            "cost_per_person": 2.75,
+            "reasoning": "From Moxy, Route 150 is the low-cost option if its current schedule fits the flight. The planning fare is $2.75 per person, subject to the scheduled February 1, 2027 fare change and later updates. From the North Beach rental, a direct rideshare is simpler with luggage because Route 150 does not serve 72nd Street directly. For a rideshare, budget roughly $30–$60 per vehicle one way as an estimate. ([miamidade.gov](https://www.miamidade.gov/global/transportation/fare-increase.page?utm_source=openai))",
+            "booking_url": "https://www.miamiairport.com/public-transportation",
+            "usage_steps": [
+              "Confirm the flight time, check-out time, luggage arrangements, and airport transfer the day before.",
+              "For Route 150, check live service and allow time for the MIA Mover connection; from North Beach, arrange a suitable connection or use a direct rideshare.",
+              "For rideshare, compare app fares and follow the assigned pickup instructions.",
+              "Leave a generous buffer for Miami traffic and airline check-in."
+            ]
+          }
+        ]
+      }
+    ],
+    "additional_information": "The plan assumes two adults, seven nights, no rental car, and a preference for beaches and city exploration. The leading recommendation is to fly and stay at Moxy Miami South Beach for walkability; the 72 Park one-bedroom is the value alternative, with longer trips to South Beach. The flight estimate is $1,040 total for two and is not a confirmed fare for October 12–19, 2027. Estimated seven-night lodging is $1,900–$2,300 for the recommended options, not a guaranteed all-in quote. Estimated paid activities total about $160 for two using current prices: PAMM $36, Art Deco tour $100, and Wynwood Walls $24. A practical planning budget is flights $1,040, lodging $1,900–$2,300, meals about $1,700, activities about $160, local and airport transportation reserve about $450, and contingency about $1,300: roughly $6,550–$6,950 total, leaving about $2,050–$2,450 below the $9,000 ceiling. Optional purchases, parking, higher fares, and lodging charges may change that total. Miami-Dade’s standard bus and rail fare is currently scheduled to rise to $2.75 on February 1, 2027; Miami Beach trolley service is currently free, 8 a.m.–11 p.m. daily; and the current water taxi is weekday-only. Recheck transit fares, routes, schedules, attraction hours, ticket prices, lodging checkout totals, and cancellation terms shortly before booking and again before travel. ([miamidade.gov](https://www.miamidade.gov/global/transportation/fare-increase.page?utm_source=openai))"
+  }

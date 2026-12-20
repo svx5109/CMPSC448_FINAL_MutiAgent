@@ -1,0 +1,252 @@
+========================================================================
+VACATION ITINERARY
+========================================================================
+Dates: 2027-10-12 to 2027-10-19
+Origin: Pittsburgh, Pennsylvania
+Destination: Miami and Miami Beach, Florida
+Travelers: 2
+Budget: 9000
+
+------------------------------------------------------------------------
+DAY: 2027-10-12
+------------------------------------------------------------------------
+
+Fly from Pittsburgh to Miami, check in for seven nights, then take an easy evening walk along South Beach. The flight and lodging figures below distinguish published prices from planning allowances; neither is a confirmed reservation.
+
+TRAVEL: American Airlines PIT–MIA round trip, returning October 19
+Cost per person: 500
+Booking URL: https://www.aa.com/en-us/flights-from-pittsburgh-to-miami
+Reasoning: $500 is a planning allowance for the entire round-trip ticket, not a quoted fare. A third-party listing showed $237 per person for these exact dates in a December 9, 2026 snapshot, but that price and the flight times must be confirmed on American's booking page. Flying preserves substantially more of this seven-night vacation than the bus or train. ([helloaxel.com](https://helloaxel.com/en/flights/from-pittsburgh-cruise-port-flights?utm_source=openai))
+
+TRANSPORTATION: Route 150 Miami Beach Airport Express
+Cost per person: 2.75
+Booking URL: https://www.miamidade.gov/global/transportation/metrobus-routes-serving-mia.page
+Reasoning: The published fare effective February 2027 is $2.75. This avoids a weeklong car rental and South Beach parking. The airport says Route 150 serves Miami Beach from its transit station; recheck its October 2027 timetable against your booked flight. ([miamidade.gov](https://www.miamidade.gov/global/transportation/fare-increase.page?utm_source=openai))
+Steps:
+  0. From the airport terminal, follow signs to the MIA Mover and ride it to the Miami Intermodal Center.
+  1. Find Route 150 toward Miami Beach; each traveler pays separately with a supported contactless card, mobile wallet or transit fare product.
+  2. Get off at the stop nearest your confirmed accommodation and walk or take the free South Beach trolley.
+
+ACTIVITIES: Ocean Drive and Lummus Park evening stroll
+Cost per person: 0
+Booking URL: https://www.miamiandbeaches.com/things-to-do/history-and-heritage/art-deco-historic-district
+Reasoning: A flexible, free introduction to the beach and Art Deco streets after arrival; no timed admission is needed. ([miamiandbeaches.com](https://www.miamiandbeaches.com/things-to-do/history-and-heritage/art-deco-historic-district?utm_source=openai))
+Steps:
+  0. After check-in, head toward Ocean Drive around 5th–15th streets.
+  1. Walk the public promenade and beachfront; purchase dinner separately if desired.
+Availability:
+  Dates: 2027-10-12
+  Hours: Open public streets and promenade - No ticketed closing time
+Need to know: Keep this evening flexible until the actual flight arrival time is confirmed.
+
+ACCOMMODATION: MER 302, Milla South Beach apartment — preferred seven-night stay
+Cost per person: 705
+Booking URL: https://www.staymilla.com/property/669719421224223989/best-stay-in-south-beach
+Address: Miami Beach, FL 33139; the listing does not disclose a street address publicly
+Reasoning: The operator lists all seven nights, October 12–18, as available at nightly room rates of $175, $175, $203, $226, $231, $203 and $197: $1,410 for the apartment, or $705 per traveler, BEFORE taxes and fees. It sleeps up to five, has a kitchen and laundry, and is described as about five minutes from the beach. Select October 12 check-in and October 19 checkout to obtain the actual all-in total before paying; confirm the property's short-term-rental authorization. ([staymilla.com](https://www.staymilla.com/property/669719421224223989/best-stay-in-south-beach?checkin=2027-01-11&checkout=2027-01-14&search_id=df51b2b7-1b31-5190-9602-b6b96c8f2d89))
+
+ACCOMMODATION: Residence Inn by Marriott Miami Beach South Beach — hotel alternative
+Cost per person: 1225
+Booking URL: https://www.marriott.com/en-us/hotels/miach-residence-inn-miami-beach-south-beach/overview/
+Address: 1231 17th Street, Miami Beach, FL 33139
+Reasoning: $1,225 per traveler is a seven-night planning allowance, equivalent to $350 per room per night including an allowance for taxes; it is NOT an October 2027 hotel quote. This one-room alternative offers breakfast, a kitchenette and a walkable South Beach location. Check Marriott's actual total, availability and destination fee before choosing it instead of MER 302; do not add both lodging options to the trip budget. ([marriott.com](https://www.marriott.com/en-us/hotels/miach-residence-inn-miami-beach-south-beach/overview/?scid=45f93f1b-bd77-45c9-8dab-83b6a417f6fe&y_source=1_Mjc3MTM4Ni03NjktbG9jYXRpb24ud2Vic2l0ZQ%3D%3D&utm_source=openai))
+
+------------------------------------------------------------------------
+DAY: 2027-10-13
+------------------------------------------------------------------------
+
+Spend the morning learning South Beach architecture and the afternoon at the beach. Continue at the same accommodation; the seven-night lodging cost is counted only on October 12.
+
+TRANSPORTATION: Seven-day Miami-Dade Transit pass, October 13–19
+Cost per person: 35.7
+Booking URL: https://www.miamidade.gov/global/transportation/transit-pass.page
+Reasoning: The county's published February 2027 price is $35.70 for seven consecutive days, covering the remaining vacation days if activated October 13. Walking and the separate free Miami Beach trolley are useful for shorter South Beach journeys. ([miamidade.gov](https://www.miamidade.gov/global/transportation/fare-increase.page?utm_source=openai))
+Steps:
+  0. Purchase one seven-day pass per traveler through the GO Miami-Dade Transit app, Transit Store or an eligible ticket machine.
+  1. Activate for October 13 and present or scan each person's pass when boarding eligible county buses or entering Metrorail.
+  2. Check current routes in the county app; use the free South Beach trolley where its route is more convenient.
+
+ACTIVITIES: Official Art Deco Walking Tour
+Cost per person: 50
+Booking URL: https://mdpl.org/tours/art-deco-walking-tour/
+Reasoning: A two-hour guided introduction to the South Beach streets you will explore throughout the week. The organizer currently lists adult tickets at $50 and daily departures at 10:30 a.m.; confirm the October 2027 date before payment. ([mdpl.org](https://mdpl.org/tours/art-deco-walking-tour/?utm_source=openai))
+Steps:
+  0. Select the October 13 tour and buy two adult tickets.
+  1. Arrive at the Art Deco Welcome Center, 1001 Ocean Drive, before 10:30 a.m.
+  2. Show your tickets and join the guided walk.
+Availability:
+  Dates: 2027-10-13
+  Hours: 10:30 - 12:30
+Need to know: The organizer says tours run rain or shine and cover approximately 1.5 miles; bring water and comfortable shoes. The 2027 departure remains subject to confirmation. ([mdpl.org](https://mdpl.org/tours/art-deco-walking-tour/?utm_source=openai))
+
+ACTIVITIES: South Beach afternoon
+Cost per person: 0
+Booking URL: https://www.miamiandbeaches.com/plan-your-trip/insider-guides/south-beach-guide
+Reasoning: Free public-beach time pairs naturally with the morning tour. Bring towels rather than budgeting for optional chair rentals. ([miamiandbeaches.com](https://www.miamiandbeaches.com/plan-your-trip/insider-guides/south-beach-guide?utm_source=openai))
+Steps:
+  0. Walk to a public beach access after the tour.
+  1. Check posted water conditions and lifeguard information before swimming.
+Availability:
+  Dates: 2027-10-13
+  Hours: Daylight recommended - Daylight recommended
+Need to know: Swimming depends on conditions, not merely beach access.
+
+------------------------------------------------------------------------
+DAY: 2027-10-14
+------------------------------------------------------------------------
+
+Cross Biscayne Bay for a downtown afternoon and visit Pérez Art Museum Miami after 5 p.m.
+
+TRANSPORTATION: Free Miami Beach commuter water taxi and downtown Metromover
+Cost per person: 0
+Booking URL: https://www.miamibeachfl.gov/city-hall/transportation/water-taxi/
+Reasoning: The city currently operates a free weekday water taxi between Maurice Gibb Memorial Park and Venetian Marina; the downtown Metromover is also free. Service in October 2027 is not yet guaranteed, so check both schedules beforehand. ([miamibeachfl.gov](https://www.miamibeachfl.gov/city-hall/transportation/water-taxi/%3Ftwclid%3D2-mi2j8k18glcqocv30okr9gp5?utm_source=openai))
+Steps:
+  0. Walk or take the free South Beach trolley to Maurice Gibb Memorial Park at 18th Street and Purdy Avenue.
+  1. Check that day's water-taxi timetable, board toward Venetian Marina and continue toward the museum using a suitable downtown connection.
+  2. For a late return, use a county bus covered by your pass: the published water-taxi service ends in the evening.
+
+ACTIVITIES: Pérez Art Museum Miami, Thursday evening
+Cost per person: 0
+Booking URL: https://www.pamm.org/en/visit/
+Reasoning: PAMM currently lists free admission on Thursdays after 5 p.m. and Thursday hours through 9 p.m., making this an inexpensive weather-resistant city outing. Reconfirm the offer for October 2027. ([pamm.org](https://www.pamm.org/en/visit/?utm_source=openai))
+Steps:
+  0. Check the museum's October 14 calendar and whether free-entry tickets need to be reserved.
+  1. Arrive at 1103 Biscayne Boulevard after 5 p.m.
+  2. Present any required reservation or obtain admission as directed by museum staff.
+Availability:
+  Dates: 2027-10-14
+  Hours: 17:00 - 21:00
+Need to know: Free entry and hours reflect the museum's presently published schedule, not a confirmed 2027 event. ([pamm.org](https://www.pamm.org/en/visit/?utm_source=openai))
+
+------------------------------------------------------------------------
+DAY: 2027-10-15
+------------------------------------------------------------------------
+
+Explore Wynwood's murals and nearby Miami Design District. Use county transit covered by the pass, then walk within each neighborhood.
+
+ACTIVITIES: Wynwood Walls general admission
+Cost per person: 12
+Booking URL: https://thewynwoodwalls.com/admissions
+Reasoning: The venue currently publishes $12 adult admission and 10:30 a.m.–6:30 p.m. hours. Its outdoor art suits the city-focused part of the trip. ([thewynwoodwalls.com](https://thewynwoodwalls.com/admissions?utm_source=openai))
+Steps:
+  0. Check October 15 admission availability and buy two adult tickets.
+  1. Travel to 2516 NW 2nd Avenue and show the tickets at entry.
+  2. Afterward, explore surrounding public murals and continue to the Design District.
+Availability:
+  Dates: 2027-10-15
+  Hours: 10:30 - 18:30
+Need to know: The venue says doors close 30 minutes before closing; reconfirm its 2027 schedule. Public murals outside the ticketed site can be viewed without its admission charge. ([thewynwoodwalls.com](https://thewynwoodwalls.com/info?utm_source=openai))
+
+------------------------------------------------------------------------
+DAY: 2027-10-16
+------------------------------------------------------------------------
+
+Visit Vizcaya's house and gardens, then spend the later afternoon and evening exploring Calle Ocho in Little Havana. Use county transit where practical; allow extra time for connections.
+
+ACTIVITIES: Vizcaya Museum and Gardens
+Cost per person: 25
+Booking URL: https://vizcaya.org/vizcaya-visitor/
+Reasoning: Vizcaya currently publishes $25 adult general admission during restoration and Saturday hours of 9:30 a.m.–4:30 p.m. The price and access may change before 2027. ([vizcaya.org](https://vizcaya.org/es/welcome/?utm_source=openai))
+Steps:
+  0. Choose October 16 on Vizcaya's official ticket page and verify the final price.
+  1. Travel to 3251 South Miami Avenue during opening hours.
+  2. Show mobile tickets at the gate and explore the house and gardens.
+Availability:
+  Dates: 2027-10-16
+  Hours: 09:30 - 16:30
+Need to know: Wear shoes suitable for uneven historic paths; check whether restoration affects areas you want to see. ([vizcaya.org](https://vizcaya.org/es/welcome/?utm_source=openai))
+
+ACTIVITIES: Self-guided Calle Ocho and Domino Park walk
+Cost per person: 0
+Booking URL: https://www.miamiandbeaches.com/things-to-do/attractions/explore-calle-ocho-in-little-havana
+Reasoning: A flexible public-street walk through Little Havana adds a different side of the city without another admission charge; food and drinks are extra. ([miamiandbeaches.com](https://www.miamiandbeaches.com/things-to-do/attractions/explore-calle-ocho-in-little-havana?utm_source=openai))
+Steps:
+  0. After Vizcaya, travel to the SW 8th Street area.
+  1. Walk the public street, view the murals and visit the Domino Park area.
+  2. Choose dinner independently and check individual business hours.
+Availability:
+  Dates: 2027-10-16
+  Hours: Public streets accessible throughout the day - Individual businesses vary
+Need to know: The walk is free; meals, shopping and performances are not included.
+
+------------------------------------------------------------------------
+DAY: 2027-10-17
+------------------------------------------------------------------------
+
+Make a dedicated Key Biscayne beach day at Bill Baggs Cape Florida State Park. A rideshare avoids paying for a rental car all week.
+
+TRANSPORTATION: Rideshare round trip to Bill Baggs
+Cost per person: 100
+Booking URL: https://www.uber.com/
+Reasoning: $100 per traveler is a conservative planning allowance for the shared round-trip car, NOT a quoted fare. Request an ordinary car for the two travelers and their day bags; compare the live outbound and return fares before committing. The park charges passengers dropped off by rideshare separately from vehicle entry. ([floridastateparks.org](https://www.floridastateparks.org/parks-and-trails/bill-baggs-cape-florida-state-park/hours-fees?utm_source=openai))
+Steps:
+  0. Request a ride from your accommodation to Bill Baggs Cape Florida State Park.
+  1. Review the displayed fare before accepting and pay the park's pedestrian/drop-off admission at entry.
+  2. Request a return ride well before sunset; availability and fares can vary.
+
+ACTIVITIES: Bill Baggs Cape Florida State Park beach and lighthouse grounds
+Cost per person: 2
+Booking URL: https://www.floridastateparks.org/parks-and-trails/bill-baggs-cape-florida-state-park/hours-fees
+Reasoning: Florida State Parks currently lists $2 admission for each visitor dropped off by rideshare and park hours of 8 a.m. to sundown. ([floridastateparks.org](https://www.floridastateparks.org/parks-and-trails/bill-baggs-cape-florida-state-park/hours-fees?utm_source=openai))
+Steps:
+  0. Check park alerts and the weather before leaving.
+  1. Pay admission at the entrance and follow signs to beach access.
+  2. Enjoy the beach and walking areas; depart before sundown.
+Availability:
+  Dates: 2027-10-17
+  Hours: 08:00 - Sundown
+Need to know: There are no lifeguards at this park's swimming beach, according to the park; assess conditions carefully. Confirm lighthouse-tour availability separately. ([floridastateparks.org](https://www.floridastateparks.org/parks-and-trails/bill-baggs-cape-florida-state-park/experiences-amenities?utm_source=openai))
+
+------------------------------------------------------------------------
+DAY: 2027-10-18
+------------------------------------------------------------------------
+
+Keep the final full day unhurried: South Pointe Park, the beachfront and a South Beach dinner. Walk or use the free South Beach trolley.
+
+TRANSPORTATION: Free South Beach trolley
+Cost per person: 0
+Booking URL: https://www.miamibeachfl.gov/city-hall/transportation/trolley/south-beach-trolley/
+Reasoning: The city currently lists daily service from 8 a.m. to 11 p.m., approximately every 20 minutes. Verify the route and hours closer to travel. ([miamibeachfl.gov](https://www.miamibeachfl.gov/city-hall/transportation/trolley/south-beach-trolley/?utm_source=openai))
+Steps:
+  0. Check the current South Beach trolley map and nearest stop.
+  1. Board the appropriate loop; no ticket is required.
+  2. Walk the remaining distance to the park or restaurant.
+
+ACTIVITIES: South Pointe Park and beachfront walk
+Cost per person: 0
+Booking URL: https://www.miamibeachfl.gov/city-hall/parks-and-recreation/parks-facilities-directory/south-pointe-park/
+Reasoning: A free, low-pressure final beach-and-city day. The city currently lists South Pointe Park as open daily from sunrise to sunset. ([miamibeachfl.gov](https://www.miamibeachfl.gov/city-hall/parks-and-recreation/parks-facilities-directory/south-pointe-park/?utm_source=openai))
+Steps:
+  0. Travel to 1 Washington Avenue.
+  1. Explore the public park and beach access during daylight.
+  2. Leave the park by sunset and choose dinner separately.
+Availability:
+  Dates: 2027-10-18
+  Hours: Sunrise - Sunset
+Need to know: Restaurant meals and any paid beach equipment are outside the activity price.
+
+------------------------------------------------------------------------
+DAY: 2027-10-19
+------------------------------------------------------------------------
+
+Check out and return to Pittsburgh. MER 302 lists checkout before 10 a.m.; choose a return flight that leaves sufficient time for the airport transfer and security. The round-trip flight allowance was counted on October 12.
+
+TRAVEL: Miami-to-Pittsburgh leg of the October 12–19 American Airlines round trip
+Cost per person: 0
+Booking URL: https://www.aa.com/en-us/flights-from-pittsburgh-to-miami
+Reasoning: No second flight charge is added: the $500 per-person round-trip planning allowance appears on October 12. Confirm the actual October 19 flight, baggage terms and all-in fare before booking. ([aa.com](https://www.aa.com/en-us/flights-from-pittsburgh-to-miami?utm_source=openai))
+
+TRANSPORTATION: Route 150 return to Miami International Airport
+Cost per person: 0
+Booking URL: https://www.miamidade.gov/global/transportation/metrobus-routes-serving-mia.page
+Reasoning: The seven-day county transit pass purchased for October 13–19 is already counted on October 13. Check Route 150 service against the confirmed departure time; use a separately priced rideshare if the schedule does not work. ([miamidade.gov](https://www.miamidade.gov/global/transportation/fare-increase.page?utm_source=openai))
+Steps:
+  0. Check the current airport-bound Route 150 timetable and locate your stop.
+  1. Board using each traveler's still-valid seven-day pass.
+  2. At the airport transit station, take the MIA Mover to the terminal and proceed through security.
+
+------------------------------------------------------------------------
+ADDITIONAL INFORMATION
+------------------------------------------------------------------------
+Budget is USD for both travelers. Using the preferred apartment, allow $1,000 for flights, $1,410 in published base lodging rates plus a provisional $500 for lodging taxes and fees, $76.90 for the two travelers' airport bus rides and seven-day passes, $200 for the shared Key Biscayne rideshare, $178 for listed paid activities and park entry, $1,600 for meals, and $400 for additional local rides and incidentals: approximately $5,364 total, leaving approximately $3,636 below the $9,000 cap. The $500 lodging-fee allowance, flights, rideshare, meals and incidental amounts are estimates, not checkout quotes. Do not book until the actual combined totals fit the budget. The hotel is an alternative to, not an addition to, the apartment. Airbnb-style rentals were considered; Miami Beach advises visitors to verify that a short-term rental is authorized before paying. A full-week rental car was not selected because this itinerary is mainly walkable or transit-accessible and parking adds cost; an airport rental remains an option if plans change, but no October 2027 car quote was verified. Bus service takes at least approximately 28.5 hours each way, and Amtrak's Floridian is a long-distance service, making neither attractive for these fixed dates; driving would likewise consume substantial vacation time. October falls within the Atlantic hurricane season, so favor changeable reservations and monitor official forecasts. Published transit fares, attraction hours and availability must be rechecked nearer October 2027. ([staymilla.com](https://www.staymilla.com/property/669719421224223989/best-stay-in-south-beach?checkin=2027-01-11&checkout=2027-01-14&search_id=df51b2b7-1b31-5190-9602-b6b96c8f2d89))

@@ -1,0 +1,344 @@
+{
+  "start_date": "2027-01-20",
+  "end_date": "2027-01-27",
+  "traveler_count": 2,
+  "origin": "Pittsburgh, Pennsylvania",
+  "destination": "Banff, Alberta, Canada",
+  "budget": 6000,
+  "itinerary": [
+    {
+      "date": "2027-01-20",
+      "description": "Fly from Pittsburgh to Calgary, take an airport shuttle to Banff, and check into one queen-bed hotel room. Keep the evening free for travel delays.",
+      "travel_options": [
+        {
+          "name": "Air Canada economy, Pittsburgh (PIT) to Calgary (YYC), January 20",
+          "cost_per_person": 255,
+          "reasoning": "Air Canada displayed a starting one-way fare of USD 255 for this date. This is a date-specific advertised fare, not a held ticket or confirmed flight time. Select an itinerary that lands in time for the final airport shuttle, allowing time for baggage and Canadian entry formalities. Check the two-person total, connections, and baggage charges before paying. ([aircanada.com](https://www.aircanada.com/en-us//flights-from-pittsburgh-to-calgary?utm_source=openai))",
+          "booking_url": "https://www.aircanada.com/en-us/flights-from-pittsburgh-to-calgary"
+        }
+      ],
+      "transportation_options": [
+        {
+          "name": "Banff Airporter, Calgary Airport to Banff",
+          "cost_per_person": 177.8,
+          "reasoning": "CAD 177.80 is the published adult round-trip fare; purchase one return ticket per person for January 20 and 27, rather than paying this amount again on departure day. GST and possible fuel surcharges are extra. Winter departures from YYC run through 23:00, and the scheduled journey takes about two hours. Confirm that your flight arrival leaves a comfortable connection. ([banffairporter.com](https://banffairporter.com/schedule-rates/))",
+          "booking_url": "https://banffairporter.com/schedule-rates/",
+          "usage_steps": [
+            "Book two adult return seats, entering the actual flight arrival and departure details.",
+            "At YYC, check in at the Banff Airporter desk on the arrivals level, between exit doors 5 and 6.",
+            "Board the confirmed departure and use the Banff Inn as your requested Banff drop-off; verify the drop-off when booking."
+          ]
+        },
+        {
+          "name": "Banff National Park admission for the stay",
+          "cost_per_person": 98,
+          "reasoning": "Planning allowance in CAD: eight adult daily admissions at the published CAD 12.25 rate, covering January 20–27. Buy passes for the actual period required; a Discovery Pass costs CAD 83.50 per adult and would be cheaper if eight full daily admissions are necessary. Confirm which option covers your entry and departure times before purchase. ([parks.canada.ca](https://parks.canada.ca/pn-np/ab/banff/visit/tarifs-fees?park=998))",
+          "booking_url": "https://parks.canada.ca/pn-np/ab/banff/visit/passer-passes",
+          "usage_steps": [
+            "Compare the required daily admission period with two adult Discovery Passes.",
+            "Purchase the less expensive applicable passes through Parks Canada.",
+            "Keep proof of admission accessible throughout the stay."
+          ]
+        }
+      ],
+      "accommodation_options": [
+        {
+          "name": "Banff Inn, Standard Room with one queen bed, January 20 check-in to January 27 check-out",
+          "cost_per_person": 805,
+          "address": "501 Banff Avenue, Banff, AB T1L 1A9, Canada",
+          "booking_url": "https://banffinn.com/rooms/",
+          "reasoning": "CAD 805 per person is a seven-night planning allowance, or CAD 1,610 for the room—not a verified bookable total for these dates. The hotel confirms that its Standard Room has one queen bed and accommodates two; check-in is 16:00 and check-out is 11:00. A displayed Standard Queen promotional rate of CAD 160 was found, but its applicability to all seven requested nights could not be verified. Confirm the seven-night total before booking, including the hotel's CAD 19.95 nightly local-experience fee and applicable taxes. If the quoted total exceeds CAD 1,610, revise the budget before committing. ([banffinn.com](https://banffinn.com/rooms/?utm_source=openai))"
+        }
+      ]
+    },
+    {
+      "date": "2027-01-21",
+      "description": "Take an easy daytime walk on the Fenland Trail, then see the first SnowDays snow sculptures around downtown Banff.",
+      "activity_options": [
+        {
+          "name": "Fenland Trail winter walk",
+          "cost_per_person": 0,
+          "reasoning": "This 2.1-km loop has no elevation gain and begins about a 20-minute walk from downtown. There is no separate trail charge beyond park admission. ([parks.canada.ca](https://parks.canada.ca/pn-np/ab/banff/activ/marchehiver-winterwalking/banff?wbdisable=true))",
+          "booking_url": "https://parks.canada.ca/pn-np/ab/banff/activ/marchehiver-winterwalking/banff",
+          "usage_steps": [
+            "Check the Parks Canada trail report and weather before leaving.",
+            "Walk to the Fenland trailhead west of Mount Norquay Road.",
+            "Follow the marked loop in daylight; turn back if footing or weather is poor."
+          ],
+          "availability": [
+            {
+              "dates": ["2027-01-21"],
+              "opening_time": "daylight",
+              "closing_time": "daylight"
+            }
+          ],
+          "need_to_know": "Bring insulated footwear with good traction; outdoor trail access depends on conditions."
+        },
+        {
+          "name": "SnowDays downtown snow sculptures",
+          "cost_per_person": 0,
+          "reasoning": "The free sculpture display starts January 21, 2027, in central Banff and can be visited on foot. Sculptures may still be taking shape on opening day. ([banfflakelouise.com](https://www.banfflakelouise.com/events/snowdays/snow-sculptures?utm_source=openai))",
+          "booking_url": "https://www.banfflakelouise.com/events/snowdays/snow-sculptures",
+          "usage_steps": [
+            "Walk from the hotel toward Bear Street and Central Park.",
+            "View the sculptures without a ticket; return after dark if you want to see them illuminated."
+          ],
+          "availability": [
+            {
+              "dates": ["2027-01-21"],
+              "opening_time": "anytime",
+              "closing_time": "anytime"
+            }
+          ],
+          "need_to_know": "The organizers may modify or cancel outdoor displays in extreme weather."
+        }
+      ]
+    },
+    {
+      "date": "2027-01-22",
+      "description": "Spend the day at Lake Louise, returning to Banff for an optional free SnowDays performance.",
+      "transportation_options": [
+        {
+          "name": "Roam Route 8X reserved Banff–Lake Louise round trip",
+          "cost_per_person": 25,
+          "reasoning": "CAD 25 per adult covers two CAD 12.50 rides; Roam also lists a CAD 3 transaction fee per reservation booking. The winter service connects Banff with the Lake Louise lakeshore. Reserve both directions rather than relying on walk-up seats. ([roamtransit.com](https://roamtransit.com/fares/reservations/winter-reservations/))",
+          "booking_url": "https://roamtransit.com/fares/reservations/winter-reservations/",
+          "usage_steps": [
+            "Reserve two seats in each direction for January 22, leaving ample daylight at the lake.",
+            "Go to the signed Route 8X stop at the Banff High School Transit Hub, near Moose Street.",
+            "Arrive at least 20 minutes before each reserved departure and present each rider's QR ticket."
+          ]
+        }
+      ],
+      "activity_options": [
+        {
+          "name": "Lake Louise lakeshore sightseeing",
+          "cost_per_person": 0,
+          "reasoning": "The lakeshore is a year-round national-park destination with no separate sightseeing ticket beyond admission and transportation. Stay on an appropriate maintained route rather than attempting high-elevation summer hikes in winter. ([parks.canada.ca](https://parks.canada.ca/pn-np/ab/banff/visit/les10-top10/louise?utm_source=openai))",
+          "booking_url": "https://parks.canada.ca/pn-np/ab/banff/visit/les10-top10/louise",
+          "usage_steps": [
+            "Get off Route 8X at Lake Louise Lakeshore.",
+            "Check posted conditions and enjoy the lakeshore viewpoint and a suitable short walk.",
+            "Return to the bus stop in time for your reserved Banff-bound ride."
+          ],
+          "availability": [
+            {
+              "dates": ["2027-01-22"],
+              "opening_time": "daylight",
+              "closing_time": "daylight"
+            }
+          ],
+          "need_to_know": "Do not assume lake ice is safe for walking or skating. Avoid avalanche-exposed routes unless properly trained and equipped."
+        },
+        {
+          "name": "Optional Winter Sessions performance in Banff",
+          "cost_per_person": 0,
+          "reasoning": "Winter Sessions runs January 22–23. The Bear Street mainstage requires a free ticket; other listed venue performances may not. Choose a performance that fits your actual bus return time. ([banfflakelouise.com](https://www.banfflakelouise.com/events/snowdays/winter-sessions))",
+          "booking_url": "https://www.banfflakelouise.com/events/snowdays/winter-sessions",
+          "usage_steps": [
+            "Check the published Friday lineup.",
+            "Reserve free mainstage tickets if attending a mainstage performance.",
+            "Walk to the listed downtown venue after returning from Lake Louise."
+          ],
+          "availability": [
+            {
+              "dates": ["2027-01-22"],
+              "opening_time": "16:30",
+              "closing_time": "late evening"
+            }
+          ],
+          "need_to_know": "Performance times and outdoor programming can change."
+        }
+      ]
+    },
+    {
+      "date": "2027-01-23",
+      "description": "Visit Johnston Canyon for a winter walk to the Lower Falls, then return to Banff for dinner.",
+      "transportation_options": [
+        {
+          "name": "Roam Route 9, Banff–Johnston Canyon round trip",
+          "cost_per_person": 10,
+          "reasoning": "The published adult fare is CAD 5 each way. Route 9's winter timetable covers weekends, including this Saturday; it is not reservable. The timetable shows a 09:15 departure from Banff High School Transit Hub and a 12:40 departure from Johnston Canyon, giving time for a conditions-dependent Lower Falls walk. Recheck service before setting out because the route was suspended for construction earlier in the season. ([roamtransit.com](https://roamtransit.com/wp-content/uploads/2026/09/Route-9_Schedule_Winter.pdf#page=1))",
+          "booking_url": "https://roamtransit.com/schedules-routes/johnston-canyon-regional-route-9/",
+          "usage_steps": [
+            "Confirm Route 9 is running and check canyon access on the morning of travel.",
+            "Buy two adult fares for each direction through a Roam-supported ticket method or carry exact cash.",
+            "Board at Banff High School Transit Hub before 09:15; be at the canyon stop before the planned 12:40 return."
+          ]
+        }
+      ],
+      "activity_options": [
+        {
+          "name": "Johnston Canyon Lower Falls winter walk",
+          "cost_per_person": 0,
+          "reasoning": "The Lower Falls are 1.2 km from the trailhead, with no separate activity ticket beyond park admission. Parks Canada warns that the canyon trail is usually very icy. ([parks.canada.ca](https://parks.canada.ca/pn-np/ab/banff/activ/marchehiver-winterwalking/banff?wbdisable=true))",
+          "booking_url": "https://parks.canada.ca/pn-np/ab/banff/activ/marchehiver-winterwalking/banff",
+          "usage_steps": [
+            "Check the current trail report and posted notices at the trailhead.",
+            "Wear ice cleats and follow the marked trail toward the Lower Falls.",
+            "Turn around early enough to reach your return bus; skip the walk if access or conditions are unsafe."
+          ],
+          "availability": [
+            {
+              "dates": ["2027-01-23"],
+              "opening_time": "09:50",
+              "closing_time": "12:40"
+            }
+          ],
+          "need_to_know": "The times shown are the proposed bus-arrival-to-bus-departure window, not guaranteed trail operating hours. Do not continue to the Upper Falls unless conditions and your return schedule allow it."
+        }
+      ]
+    },
+    {
+      "date": "2027-01-24",
+      "description": "Enjoy a short Bow River and Bow Falls sightseeing outing, then relax at Banff Upper Hot Springs.",
+      "transportation_options": [
+        {
+          "name": "Roam Route 1 return rides to Upper Hot Springs",
+          "cost_per_person": 4,
+          "reasoning": "Two CAD 2 adult local rides provide a car-free trip between downtown Banff and the Sulphur Mountain/Upper Hot Springs area. Check the winter departure times before leaving. ([roamtransit.com](https://roamtransit.com/fares/))",
+          "booking_url": "https://roamtransit.com/schedules-routes/route-1/",
+          "usage_steps": [
+            "Check the current Route 1 schedule.",
+            "Buy or carry fares for both directions.",
+            "Board downtown for Upper Hot Springs and check the time of the return bus."
+          ]
+        }
+      ],
+      "activity_options": [
+        {
+          "name": "Bow River and Bow Falls viewpoints",
+          "cost_per_person": 0,
+          "reasoning": "A flexible, no-separate-ticket sightseeing outing close to Banff town; shorten it if paths are icy or temperatures are uncomfortable. ([parks.canada.ca](https://parks.canada.ca/-/media/pn-np/ab/banff/wet4/visit/depliants-brochures/pdf/2024_wintertrails_banffarea_en.pdf?utm_source=openai#page=1))",
+          "booking_url": "https://parks.canada.ca/pn-np/ab/banff/activ/marchehiver-winterwalking/banff",
+          "usage_steps": [
+            "Check the weather and choose a cleared, open pedestrian route from downtown.",
+            "Visit the river and falls viewpoints in daylight.",
+            "Return to downtown before taking Route 1."
+          ],
+          "availability": [
+            {
+              "dates": ["2027-01-24"],
+              "opening_time": "daylight",
+              "closing_time": "daylight"
+            }
+          ],
+          "need_to_know": "Stay on open paths and back from icy river edges."
+        },
+        {
+          "name": "Banff Upper Hot Springs",
+          "cost_per_person": 19.75,
+          "reasoning": "Parks Canada lists adult admission at CAD 19.75, with a locker token included. Published hours are daily 10:00–22:00, with last entry at 21:30. ([parks.canada.ca](https://parks.canada.ca/pn-np/ab/banff/visit/tarifs-fees?park=998))",
+          "booking_url": "https://parks.canada.ca/pn-np/ab/banff/sources-banff-springs",
+          "usage_steps": [
+            "Check the day's operating status and pack swimwear.",
+            "Take Route 1 to the Upper Hot Springs stop.",
+            "Pay admission on arrival, use the changing facilities, and leave time for the return bus."
+          ],
+          "availability": [
+            {
+              "dates": ["2027-01-24"],
+              "opening_time": "10:00",
+              "closing_time": "22:00"
+            }
+          ],
+          "need_to_know": "Hours can change; verify them shortly before the visit."
+        }
+      ]
+    },
+    {
+      "date": "2027-01-25",
+      "description": "Keep a flexible national-park day for an easy walk near Banff. Choose the Marsh Loop if conditions permit, or revisit the downtown riverfront if they do not.",
+      "activity_options": [
+        {
+          "name": "Marsh Loop winter walk",
+          "cost_per_person": 0,
+          "reasoning": "Parks Canada describes this as a 2.8-km loop with minimal elevation gain near the Cave and Basin area. There is no separate trail ticket beyond park admission. ([parks.canada.ca](https://parks.canada.ca/pn-np/ab/banff/activ/marchehiver-winterwalking/banff?wbdisable=true))",
+          "booking_url": "https://parks.canada.ca/pn-np/ab/banff/activ/marchehiver-winterwalking/banff",
+          "usage_steps": [
+            "Check the trail report and daylight available.",
+            "Travel to the Cave and Basin trailhead by an open pedestrian route or a locally available taxi.",
+            "Follow the marked loop and turn back if conditions deteriorate."
+          ],
+          "availability": [
+            {
+              "dates": ["2027-01-25"],
+              "opening_time": "daylight",
+              "closing_time": "daylight"
+            }
+          ],
+          "need_to_know": "A taxi, if needed, is not included in the listed activity cost. Confirm its fare before riding."
+        }
+      ]
+    },
+    {
+      "date": "2027-01-26",
+      "description": "Use the final full day for another easy Banff National Park walk and the illuminated SnowDays sculptures. Pack for tomorrow's airport transfer.",
+      "activity_options": [
+        {
+          "name": "Fenland and Bow River flexible winter outing",
+          "cost_per_person": 0,
+          "reasoning": "Keeping this day near town avoids depending on another long-distance bus trip immediately before departure. Choose the length of walk based on the day's conditions. ([parks.canada.ca](https://parks.canada.ca/pn-np/ab/banff/activ/marchehiver-winterwalking/banff?wbdisable=true))",
+          "booking_url": "https://parks.canada.ca/pn-np/ab/banff/activ/marchehiver-winterwalking/banff",
+          "usage_steps": [
+            "Check Parks Canada conditions.",
+            "Walk a suitable portion of the Fenland or downtown riverside routes in daylight.",
+            "Return to the hotel to pack."
+          ],
+          "availability": [
+            {
+              "dates": ["2027-01-26"],
+              "opening_time": "daylight",
+              "closing_time": "daylight"
+            }
+          ],
+          "need_to_know": "Ice cleats are useful when paths are slippery."
+        },
+        {
+          "name": "SnowDays illuminated sculpture stroll",
+          "cost_per_person": 0,
+          "reasoning": "The free downtown sculptures are displayed during this travel period and lit nightly. ([banfflakelouise.com](https://www.banfflakelouise.com/events/snowdays/snow-sculptures?utm_source=openai))",
+          "booking_url": "https://www.banfflakelouise.com/events/snowdays/snow-sculptures",
+          "usage_steps": [
+            "Walk to Bear Street and nearby sculpture locations after dark.",
+            "Return to the hotel early enough for your selected airport-shuttle departure."
+          ],
+          "availability": [
+            {
+              "dates": ["2027-01-26"],
+              "opening_time": "after dark",
+              "closing_time": "late evening"
+            }
+          ],
+          "need_to_know": "Outdoor displays are weather-dependent."
+        }
+      ]
+    },
+    {
+      "date": "2027-01-27",
+      "description": "Check out, ride the prebooked airport shuttle to Calgary, and fly back to Pittsburgh.",
+      "travel_options": [
+        {
+          "name": "Air Canada economy, Calgary (YYC) to Pittsburgh (PIT), January 27",
+          "cost_per_person": 380,
+          "reasoning": "Air Canada's date-specific fare listing showed a starting one-way price of CAD 380 for January 27. This is not a held ticket or a confirmed same-day arrival in Pittsburgh. Book only after verifying the complete flight schedule and that it works with a Banff-to-YYC shuttle arriving at least three hours before departure. Compare Air Canada's two-person round-trip checkout price with the two separate one-way fares before purchasing. ([aircanada.com](https://www.aircanada.com/zh-ca/flights-from-calgary-to-pittsburgh?utm_source=openai))",
+          "booking_url": "https://www.aircanada.com/en-ca/flights-from-calgary-to-pittsburgh"
+        }
+      ],
+      "transportation_options": [
+        {
+          "name": "Banff Airporter return leg, Banff to Calgary Airport",
+          "cost_per_person": 0,
+          "reasoning": "Included in the CAD 177.80 adult return fare budgeted on January 20. Published winter departures begin at 05:00 and take about two hours to reach YYC. Select the departure against your purchased flight time, not an assumed flight time. ([banffairporter.com](https://banffairporter.com/schedule-rates/))",
+          "booking_url": "https://banffairporter.com/schedule-rates/",
+          "usage_steps": [
+            "Confirm the hotel pickup location and time on your return-shuttle booking.",
+            "Check out of Banff Inn; be ready with luggage before pickup.",
+            "Allow a substantial airport buffer for winter road conditions, check-in, and U.S.-bound formalities."
+          ]
+        }
+      ]
+    }
+  ],
+  "additional_information": "Planning assumptions: the USD 6,000 budget is for both adults, both hold valid U.S. passports, and neither will drive in Canada; no rental car is proposed. Airfare is labeled in its quoted currency: USD 255 outbound and CAD 380 inbound per person. Other listed paid items are CAD; the hotel figure is a planning allowance, not a confirmed reservation. As a conservative budget check, treating every quoted CAD as though it were USD gives approximately 2 × (255 + 380 + 177.80 + 98 + 805 + 25 + 10 + 4 + 19.75) = 3,549.10, before the Roam reservation fee, hotel or shuttle extras, baggage, local taxis, meals, and incidentals. Reserving approximately USD 1,200 for two people's meals and USD 700 for those extras still leaves room under USD 6,000. Do not purchase until the actual seven-night hotel total and flights fit the budget and the January 27 flight connects feasibly with the shuttle. Flights, hotel availability, and fares may change. U.S. citizens traveling with valid U.S. passports do not need a Canadian visa or eTA. January can be extremely cold; pack winter layers and traction, check trail and road conditions daily, and do not plan a winter visit to Moraine Lake or the February 3–7 Ice Magic event during this January stay. ([ircc.canada.ca](https://www.ircc.canada.ca/english/helpcentre/answer.asp?qnum=1116&top=1&utm_source=openai))"
+}
