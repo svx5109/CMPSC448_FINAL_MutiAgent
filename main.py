@@ -5,6 +5,18 @@ from openai import OpenAI
 import agents
 from agents import Travel_Agents
 
+# global variables
+is_multi_agent = None
+
+# checks if text is a integer
+def is_int(text: str):
+    try:
+        int(text)
+        return True
+    except ValueError:
+        return False
+
+# gets a user's starting inputs for a vacation
 def get_user_inputs():
     start_date = input("\nWhat date do you plan to leave for your vacation?\n")
     return_date = input("\nWhen do you plan to go back?\n")
@@ -31,8 +43,35 @@ def get_user_inputs():
     """
     return prompt
 
+# Let the user select between a single-agent system or a multi-agent system
+def select_system():
+    global is_multi_agent
+    
+    print("Which system do you want to use?\n1. Single-Agent (cheaper)\n2. Multi-Agent (better performance)")
+    while is_multi_agent == None:
+        output_text = input("Select option number: ")
+        if is_int(output_text):
+            option_number = int(output_text)
+            if option_number == 1:
+                is_multi_agent = False
+            elif option_number == 2:
+                is_multi_agent = True
+            else:
+                print("Not a valid option number!\n")
+        else:
+            print("Not a number!\n")
 
-prompt = get_user_inputs()
+# Main loop
+def main():
+    select_system()
+    prompt = get_user_inputs()
 
-print()
-print(Travel_Agents.travel_planner_solo.run(prompt))
+    print()
+
+    if not is_multi_agent:
+        print(Travel_Agents.travel_planner_solo.run(prompt))
+    else:
+        print(Travel_Agents.travel_planner_multi.run(prompt))
+
+main()
+
